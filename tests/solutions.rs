@@ -27,3 +27,4 @@ solution_day!(day5, "888", "344378119285354");
 solution_day!(day6, "4309240495780", "0"); // TODO part 2
 solution_day!(day7, "1573", "0"); // TODO part 2
 solution_day!(day8, "32103", "8133642976");
+solution_day!(day9, "4761736832", "0"); // TODO part 2
