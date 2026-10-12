@@ -10,7 +10,7 @@ lto = true
 
 [dependencies]
 anyhow = "1.0.100"
-itertools = "0.14.0"
+itertools = "0.15.0"
 
 [dev-dependencies]
 assert_cmd = "2"
